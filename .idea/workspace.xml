@@ -5,13 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="860ee2e2-ae61-4bf6-b36b-15d86a5d0fe5" name="Changes" comment="Merge branch 'user-service-dev' into potassium&#10;&#10;# Conflicts:&#10;#&#9;user-service/.gitignore">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/controller/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/dto/APIResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/dto/APIResponse.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/dto/UserRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/dto/UserRequestDTO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/dto/UserResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/dto/UserResponseDTO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/service/UserService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/service/impl/UserServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/service/impl/UserServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/entity/Address.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/entity/Address.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/entity/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/java/com/ecommerce/user_service/entity/User.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,8 +19,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="Interface" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -55,61 +53,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.3361115566903467E-248" />
-      <entry key="MS500" value="3.196304254934208E-50" />
-      <entry key="S2" value="4.234489440138292E-13" />
-      <entry key="S5" value="1.2803416961017785E-5" />
-      <entry key="S10" value="0.005960568708244256" />
-      <entry key="S30" value="0.5530164216643401" />
-      <entry key="S60" value="1.9089306955681347" />
-      <entry key="M2" value="4.095747420598477" />
-      <entry key="M5" value="9.352125429358358" />
-      <entry key="M10" value="14.99958803750215" />
-      <entry key="M15" value="18.14965422556269" />
-      <entry key="M30" value="22.96757345114234" />
-      <entry key="H1" value="40.886160110139144" />
-      <entry key="H2" value="110.71282679145224" />
-      <entry key="H4" value="222.9252621092793" />
-      <entry key="D1" value="424.4920547587686" />
-      <entry key="W1" value="475.81972702320456" />
+      <entry key="MS100" value="1.0000000004436067" />
+      <entry key="MS500" value="1.0135018508035236" />
+      <entry key="S2" value="1.4152143643007933" />
+      <entry key="S5" value="2.0039855303391194" />
+      <entry key="S10" value="2.4011844120077726" />
+      <entry key="S30" value="2.7907822825687747" />
+      <entry key="S60" value="3.3497444835069463" />
+      <entry key="M2" value="6.6231648257089155" />
+      <entry key="M5" value="17.40708297743987" />
+      <entry key="M10" value="27.184904653481752" />
+      <entry key="M15" value="35.56253613308212" />
+      <entry key="M30" value="63.18558443291895" />
+      <entry key="H1" value="109.23004166476117" />
+      <entry key="H2" value="192.65718030621184" />
+      <entry key="H4" value="319.601402880275" />
+      <entry key="D1" value="568.3840110283317" />
+      <entry key="W1" value="635.7875543357312" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000453417493955" />
-      <entry key="S5" value="1.0215428696856534" />
-      <entry key="S10" value="1.221137203690374" />
-      <entry key="S30" value="2.810208133195406" />
-      <entry key="S60" value="5.365183405671332" />
-      <entry key="M2" value="9.93216453528438" />
-      <entry key="M5" value="22.000147527429114" />
-      <entry key="M10" value="35.051664990216324" />
-      <entry key="M15" value="42.31658731067296" />
-      <entry key="M30" value="52.81840823219041" />
-      <entry key="H1" value="73.74779948438271" />
-      <entry key="H2" value="131.8799092486801" />
-      <entry key="H4" value="213.46654501505714" />
-      <entry key="D1" value="348.1976082553617" />
-      <entry key="W1" value="381.1496336350359" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.0602443139053273E-184" />
+      <entry key="S10" value="1.4428958667189853E-92" />
+      <entry key="S30" value="4.055659708918305E-31" />
+      <entry key="S60" value="1.045626277697756E-15" />
+      <entry key="M2" value="6.282815403428158E-8" />
+      <entry key="M5" value="0.0048182466272829695" />
+      <entry key="M10" value="0.41235356769271386" />
+      <entry key="M15" value="2.1880023958712185" />
+      <entry key="M30" value="12.830037176585154" />
+      <entry key="H1" value="38.082251938777034" />
+      <entry key="H2" value="95.65126681482549" />
+      <entry key="H4" value="183.96986787384319" />
+      <entry key="D1" value="349.56507873444406" />
+      <entry key="W1" value="393.14972364379884" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0011939846461836603" />
-      <entry key="MS500" value="0.2602553994210279" />
-      <entry key="S2" value="0.714281877155363" />
-      <entry key="S5" value="0.8928212755935834" />
-      <entry key="S10" value="1.145870284424665" />
-      <entry key="S30" value="3.2786675814118813" />
-      <entry key="S60" value="7.17783706237154" />
-      <entry key="M2" value="13.933200378105557" />
-      <entry key="M5" value="31.264815791596718" />
-      <entry key="M10" value="49.97979162560281" />
-      <entry key="M15" value="60.40817715139035" />
-      <entry key="M30" value="75.74934237019238" />
-      <entry key="H1" value="114.6080283546506" />
-      <entry key="H2" value="242.569379804656" />
-      <entry key="H4" value="436.37291894659626" />
-      <entry key="D1" value="772.6845456587328" />
-      <entry key="W1" value="856.9685610604856" />
+      <entry key="MS100" value="0.0014801920594329822" />
+      <entry key="MS500" value="0.2816828252645635" />
+      <entry key="S2" value="1.056245213139651" />
+      <entry key="S5" value="1.7095406794446588" />
+      <entry key="S10" value="2.179317527687506" />
+      <entry key="S30" value="2.688843730008506" />
+      <entry key="S60" value="3.294156128099195" />
+      <entry key="M2" value="6.593818283198615" />
+      <entry key="M5" value="17.39936826800698" />
+      <entry key="M10" value="27.589872363386824" />
+      <entry key="M15" value="37.743089709267245" />
+      <entry key="M30" value="76.00456449962034" />
+      <entry key="H1" value="147.29796774569988" />
+      <entry key="H2" value="288.2911197259136" />
+      <entry key="H4" value="503.554823739627" />
+      <entry key="D1" value="917.9439279111351" />
+      <entry key="W1" value="1028.9364498172372" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -124,29 +122,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Downloaded.Files.Path.Enabled": "false",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Repository.Attach.Annotations": "false",
-    "Repository.Attach.JavaDocs": "false",
-    "Repository.Attach.Sources": "false",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "Spring Boot.UserServiceApplication.executor": "Run",
-    "git-widget-placeholder": "user-service-dev",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "E:/springboot/fork/ecommerce",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.UserServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;potassium&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/springboot/fork/ecommerce&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="UserServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
@@ -187,5 +187,8 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="Jenkinsfile" />
   </component>
 </project>

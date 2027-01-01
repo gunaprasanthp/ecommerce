@@ -1,0 +1,33 @@
+
+pipeline {
+    agent any
+
+    stages {
+
+        stage('Build and Test') {
+            steps {
+                echo 'Building User Microservice...'
+
+                bat 'cd user-service && mvn -B clean verify'
+            }
+        }
+    }
+
+    post {
+        always {
+            junit 'user-service/target/surefire-reports/*.xml'
+        }
+
+        success {
+            archiveArtifacts(
+                artifacts: 'user-service/target/*.jar',
+                fingerprint: true
+            )
+            echo 'Build completed successfully!'
+        }
+
+        failure {
+            echo 'Build failed. Check the console output.'
+        }
+    }
+}

@@ -80,7 +80,7 @@ public class UserController {
         return ResponseEntity.ok(response);
     }
     // DELETE  /api/user/{userId}
-    @DeleteMapping
+    @DeleteMapping("/{id}")
     public ResponseEntity<APIResponse<String>> deleteUser(@PathVariable Long id) {
         userService.deleteUser(id);
         APIResponse<String> response = new APIResponse<>(
